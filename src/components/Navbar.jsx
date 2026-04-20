@@ -46,13 +46,26 @@ const Navbar = () => {
         </nav>
 
         {/* Mobile Toggle */}
-        <div style={{ display: 'flex' }} className="mobile-toggle">
+        <div className="mobile-toggle relative z-[101]">
           <button 
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             style={{ background: 'none', border: 'none', color: 'white', cursor: 'pointer' }}
           >
             {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
+        </div>
+
+        {/* Mobile Navigation Menu */}
+        <div className={`mobile-nav ${isMobileMenuOpen ? 'open' : ''}`}>
+          <Link to="/" className={`nav-link ${isActive('/', '') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>Home</Link>
+          <Link to="/about" className={`nav-link ${isActive('/about') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>About</Link>
+          <Link to="/programs" className={`nav-link ${isActive('/programs') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>Programs</Link>
+          <Link to="/system" className={`nav-link ${isActive('/system') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>System</Link>
+          <Link to="/#results" className="nav-link" onClick={() => setIsMobileMenuOpen(false)}>Results</Link>
+          
+          <Button variant="primary" style={{ padding: '1rem 2.5rem', fontSize: '1.25rem', marginTop: '2rem' }} onClick={() => { setIsMobileMenuOpen(false); window.location.href = '/#book'; }}>
+            Book Call
+          </Button>
         </div>
       </div>
     </header>
