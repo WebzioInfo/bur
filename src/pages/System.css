@@ -1,0 +1,20 @@
+/* System V3 Styles */
+.system-page {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+/* V3 Overrides */
+.md\:flex-row-reverse {
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .md\:flex-row-reverse {
+    flex-direction: row-reverse;
+  }
+}
+
+/* Base styles imported from Home.css natively through utility classes */
+

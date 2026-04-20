@@ -1,0 +1,17 @@
+.programs-page {
+  position: relative;
+  min-height: 100vh;
+}
+
+@media (min-width: 768px) {
+  .max-w-5xl { max-width: 64rem; }
+  .md\:gap-12 { gap: 3rem; }
+}
+
+.program-full-card:hover .card-explore {
+  color: var(--accent-blue);
+@media (max-width: 768px) {
+  .program-full-card {
+    padding: 2rem;
+  }
+}

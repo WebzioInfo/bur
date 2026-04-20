@@ -1,0 +1,10 @@
+
+> bur@0.0.0 lint
+> eslint .
+
+
+C:\Users\LAPTEX\OneDrive\Desktop\bur\src\components\Navbar.jsx
+  10:9  error  'location' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+✖ 1 problem (1 error, 0 warnings)
+

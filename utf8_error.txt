@@ -1,0 +1,142 @@
+﻿node.exe : 
+[31mΓ£ù[39m Build 
+failed in 459ms
+At C:\Program Files\no
+dejs\npx.ps1:29 char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([31mΓ£ù[   
+ 39m Build failed     
+in 459ms:String)     
+[], RemoteExcepti    
+on
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+[31merror during 
+build:
+[31mBuild failed 
+with 1 error:
+
+[plugin vite:css-post]
+SyntaxError: 
+[lightningcss minify] 
+Unknown at rule: 
+@keyframes
+851 |  }
+852 |  
+853 |  @keyframes 
+floatOrb {
+    |                 
+    ^
+854 |    0% { 
+transform: 
+translate(0, 0) 
+scale(1); }
+855 |    50% { 
+transform: 
+translate(10vw, 5vh) 
+scale(1.1); }
+    at 
+Module.<anonymous> (C:
+\Users\LAPTEX\OneDrive
+\Desktop\bur\node_modu
+les\lightningcss\node\
+index.js:56:14)
+    at minifyCSS (file
+:///C:/Users/LAPTEX/On
+eDrive/Desktop/bur/nod
+e_modules/vite/dist/no
+de/chunks/node.js:2120
+2:59)
+    at async 
+finalizeCss (file:///C
+:/Users/LAPTEX/OneDriv
+e/Desktop/bur/node_mod
+ules/vite/dist/node/ch
+unks/node.js:21048:36)
+    at async 
+Promise.all (index 1)
+    at async 
+Object.run (file:///C:
+/Users/LAPTEX/OneDrive
+/Desktop/bur/node_modu
+les/vite/dist/node/chu
+nks/node.js:2436:22)
+    at async PluginCon
+textImpl.renderChunk (
+file:///C:/Users/LAPTE
+X/OneDrive/Desktop/bur
+/node_modules/vite/dis
+t/node/chunks/node.js:
+20587:19)
+    at async plugin (f
+ile:///C:/Users/LAPTEX
+/OneDrive/Desktop/bur/
+node_modules/rolldown/
+dist/shared/bindingify
+-input-options-e7ze4hP
+R.mjs:1234:16)
+    at async 
+plugin.<computed> (fil
+e:///C:/Users/LAPTEX/O
+neDrive/Desktop/bur/no
+de_modules/rolldown/di
+st/shared/bindingify-i
+nput-options-e7ze4hPR.
+mjs:1593:12)[31m
+    at aggregateBindin
+gErrorsIntoJsError (fi
+le:///C:/Users/LAPTEX/
+OneDrive/Desktop/bur/n
+ode_modules/rolldown/d
+ist/shared/error-BLhcS
+yeg.mjs:48:18)
+    at 
+unwrapBindingResult (f
+ile:///C:/Users/LAPTEX
+/OneDrive/Desktop/bur/
+node_modules/rolldown/
+dist/shared/error-BLhc
+Syeg.mjs:18:128)
+    at #build (file://
+/C:/Users/LAPTEX/OneDr
+ive/Desktop/bur/node_m
+odules/rolldown/dist/s
+hared/rolldown-build-C
+PrIX9V6.mjs:3313:34)
+    at async 
+buildEnvironment (file
+:///C:/Users/LAPTEX/On
+eDrive/Desktop/bur/nod
+e_modules/vite/dist/no
+de/chunks/node.js:3284
+9:64)
+    at async 
+Object.build (file:///
+C:/Users/LAPTEX/OneDri
+ve/Desktop/bur/node_mo
+dules/vite/dist/node/c
+hunks/node.js:33271:19
+)
+    at async 
+Object.buildApp (file:
+///C:/Users/LAPTEX/One
+Drive/Desktop/bur/node
+_modules/vite/dist/nod
+e/chunks/node.js:33268
+:153)
+    at async 
+CAC.<anonymous> (file:
+///C:/Users/LAPTEX/One
+Drive/Desktop/bur/node
+_modules/vite/dist/nod
+e/cli.js:778:3) {
+  errors: 
+[Getter/Setter]
+}[39m

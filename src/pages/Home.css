@@ -1,0 +1,109 @@
+/* V3 HOME SECTION STYLES */
+
+.v3-home-page {
+  position: relative;
+  overflow: hidden;
+}
+
+/* 1. AGGRESSIVE HERO V3 */
+.v3-hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-top: 10vh;
+}
+
+.v3-hero-content {
+  max-width: 1200px;
+  position: relative;
+  z-index: 10;
+}
+
+.border-gold {
+  border-color: var(--accent-gold-start);
+}
+
+/* 2. BRUTALIST STATS V3 */
+.v3-section {
+  position: relative;
+  z-index: 10;
+}
+
+.v3-visual-block {
+  width: 100%;
+  max-width: 500px;
+  margin-left: auto;
+}
+
+.border-gold-light {
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* 3. AVANT-GARDE PATHS V3 */
+.v3-path-list {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.v3-path-row {
+  transform: translateY(0);
+}
+
+.v3-path-row:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 40px rgba(212, 175, 55, 0.1);
+}
+
+/* UTILS ONLY FOR HOME V3 */
+.py-32 { padding-top: 8rem; padding-bottom: 8rem; }
+.py-40 { padding-top: 10rem; padding-bottom: 10rem; }
+.bg-black\/50 { background-color: rgba(0, 0, 0, 0.5); }
+.border-y { border-top: 1px solid; border-bottom: 1px solid; }
+.border-white\/5 { border-color: rgba(255, 255, 255, 0.05); }
+.border-white\/10 { border-color: rgba(255, 255, 255, 0.1); }
+.border-gold\/50 { border-color: rgba(212, 175, 55, 0.5); }
+.border-l-4 { border-left-width: 4px; border-left-style: solid;  }
+.border-l-gold { border-left-color: var(--accent-gold-start); }
+.border-gold { border-color: var(--accent-gold-start); }
+
+/* Tailwind-ish specific spacing overrides for JSX */
+.pl-6 { padding-left: 1.5rem; }
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.text-5xl { font-size: 3rem; }
+.text-6xl { font-size: 3.75rem; }
+.text-7xl { font-size: 4.5rem; }
+.leading-none { line-height: 1; }
+.text-red-500 { color: #ef4444; }
+.text-red-500\/50 { color: rgba(239, 68, 68, 0.5); }
+.line-through { text-decoration: line-through; }
+.bg-blue-900\/20 { background-color: rgba(30, 58, 138, 0.2); }
+.rounded-3xl { border-radius: 1.5rem; }
+.blur-2xl { filter: blur(40px); }
+.-z-10 { z-index: -10; }
+.w-16 { width: 4rem; }
+.h-16 { height: 4rem; }
+.rounded-full { border-radius: 9999px; }
+
+/* Group Hover simulation */
+.v3-path-row:hover .group-hover\:text-gold\/20 { color: rgba(212, 175, 55, 0.2); }
+.v3-path-row:hover .group-hover\:text-gold { color: var(--accent-gold-start); }
+.v3-path-row:hover .group-hover\:bg-gold { background-color: var(--accent-gold-start); }
+.v3-path-row:hover .group-hover\:text-black { color: #000; }
+.v3-path-row:hover .group-hover\:border-gold { border-color: var(--accent-gold-start); }
+.v3-path-row:hover .group-hover\:translate-y-0 { transform: translateY(0); }
+
+.bg-gold\/5 { background-color: rgba(212, 175, 55, 0.05); }
+.translate-y-full { transform: translateY(100%); }
+.transition-transform { transition-property: transform; }
+.duration-500 { transition-duration: 500ms; }
+.ease-out { transition-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+
+@media (min-width: 768px) {
+  .md\:text-7xl { font-size: 4.5rem; }
+  .md\:text-4xl { font-size: 2.25rem; }
+  .md\:flex-row { flex-direction: row; }
+  .md\:items-center { align-items: center; }
+  .md\:p-12 { padding: 3rem; }
+  .md\:p-16 { padding: 4rem; }
+}
